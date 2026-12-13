@@ -1,0 +1,17 @@
+{
+  "name": "WinMac",
+  "url": "https://winmac.nks-hub.cz/",
+  "description": "Adds a Windows-style taskbar, a Start menu, Alt+Tab window switching and Windows keyboard shortcuts to macOS 14 and later.",
+  "kind": "software",
+  "section": "taskbar-start-menu",
+  "tags": [
+    "taskbar",
+    "start-menu",
+    "window-switcher",
+    "keyboard-shortcuts",
+    "macos"
+  ],
+  "platforms": [
+    "macos"
+  ]
+}

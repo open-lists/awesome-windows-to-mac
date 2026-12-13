@@ -1,0 +1,17 @@
+{
+  "name": "LinearMouse",
+  "url": "https://linearmouse.app/",
+  "repository": "https://github.com/linearmouse/linearmouse",
+  "description": "Sets scroll direction, pointer speed and acceleration separately for each mouse and trackpad and remaps mouse buttons.",
+  "kind": "software",
+  "section": "keyboard-mouse",
+  "tags": [
+    "mouse",
+    "scrolling",
+    "macos"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macos"
+  ]
+}

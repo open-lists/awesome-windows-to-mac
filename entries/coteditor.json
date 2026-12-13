@@ -1,0 +1,16 @@
+{
+  "name": "CotEditor",
+  "url": "https://coteditor.com/",
+  "repository": "https://github.com/coteditor/CotEditor",
+  "description": "Plain-text editor for macOS with syntax highlighting, regular-expression find and replace and a split view.",
+  "kind": "software",
+  "section": "text-editors",
+  "tags": [
+    "text-editor",
+    "macos"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "macos"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Maccy",
+  "url": "https://maccy.app/",
+  "repository": "https://github.com/p0deje/Maccy",
+  "description": "Clipboard manager that keeps a searchable history of copied items and opens with a keyboard shortcut.",
+  "kind": "software",
+  "section": "clipboard",
+  "tags": [
+    "clipboard",
+    "keyboard-shortcuts",
+    "macos"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macos"
+  ]
+}

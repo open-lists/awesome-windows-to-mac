@@ -1,0 +1,55 @@
+{
+  "title": "Awesome Windows to Mac",
+  "tagline": "Tools that bring Windows habits to macOS for people who switched from a PC.",
+  "scope": "Belongs here: macOS apps that restore a behaviour people know from Windows, such as window snapping, a taskbar and Start menu, Alt+Tab between windows, PC keyboard and mouse behaviour, clipboard history, a dual-pane file manager or a Notepad-style editor, plus tools for running or reaching Windows from a Mac. Open-source and closed-source apps are both accepted as long as they are maintained. Does not belong here: general Mac apps with no link to a Windows habit, tools that do not run on macOS and abandoned projects.",
+  "requiresOpenSource": false,
+  "catalogCategory": "cat_system_tools",
+  "sections": [
+    {
+      "id": "window-management",
+      "title": "Window management",
+      "description": "Snapping, tiling and switching between windows."
+    },
+    {
+      "id": "taskbar-start-menu",
+      "title": "Taskbar and Start menu",
+      "description": "A taskbar, a Start menu, Dock previews and menu bar icons that behave like the Windows shell."
+    },
+    {
+      "id": "keyboard-mouse",
+      "title": "Keyboard and mouse",
+      "description": "Key remapping, scroll direction and pointer behaviour for PC keyboards and mice."
+    },
+    {
+      "id": "clipboard",
+      "title": "Clipboard",
+      "description": "Clipboard history like the one behind Win+V."
+    },
+    {
+      "id": "file-managers",
+      "title": "File managers",
+      "description": "Alternatives to Finder for people used to Explorer or Total Commander."
+    },
+    {
+      "id": "system-monitor",
+      "title": "Task manager and system information",
+      "description": "Process lists and live readings of CPU, memory, disk and network."
+    },
+    {
+      "id": "text-editors",
+      "title": "Notepad and text editors",
+      "description": "Plain-text editors that stand in for Notepad and Notepad++.",
+      "catalogCategory": "cat_productivity"
+    },
+    {
+      "id": "windows-on-mac",
+      "title": "Windows on a Mac",
+      "description": "Virtual machines and remote desktop clients for running or reaching Windows."
+    },
+    {
+      "id": "package-managers",
+      "title": "Package managers",
+      "description": "Installing and updating software from the command line, as winget does."
+    }
+  ]
+}

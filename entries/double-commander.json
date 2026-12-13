@@ -1,0 +1,19 @@
+{
+  "name": "Double Commander",
+  "url": "https://doublecmd.sourceforge.io/",
+  "repository": "https://github.com/doublecmd/doublecmd",
+  "description": "Two-panel file manager modelled on Total Commander with tabs, a built-in viewer and a bulk rename tool.",
+  "kind": "software",
+  "section": "file-managers",
+  "tags": [
+    "file-manager",
+    "dual-pane",
+    "cross-platform"
+  ],
+  "license": "GPL-2.0",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ]
+}

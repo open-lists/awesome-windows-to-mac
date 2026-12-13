@@ -1,0 +1,17 @@
+{
+  "name": "Stats",
+  "url": "https://mac-stats.com/",
+  "repository": "https://github.com/exelban/stats",
+  "description": "Menu bar monitor that shows CPU, GPU, memory, disk, network, battery and sensor readings.",
+  "kind": "software",
+  "section": "system-monitor",
+  "tags": [
+    "system-monitor",
+    "menu-bar",
+    "macos"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macos"
+  ]
+}

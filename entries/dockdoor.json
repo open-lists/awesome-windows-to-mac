@@ -1,0 +1,17 @@
+{
+  "name": "DockDoor",
+  "url": "https://dockdoor.net/",
+  "repository": "https://github.com/ejbills/DockDoor",
+  "description": "Shows live window previews when you hover over a Dock icon and adds an Alt+Tab style window switcher.",
+  "kind": "software",
+  "section": "taskbar-start-menu",
+  "tags": [
+    "dock",
+    "window-switcher",
+    "macos"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "macos"
+  ]
+}

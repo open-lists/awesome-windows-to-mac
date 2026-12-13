@@ -1,0 +1,17 @@
+{
+  "name": "Rectangle",
+  "url": "https://rectangleapp.com/",
+  "repository": "https://github.com/rxhanson/Rectangle",
+  "description": "Moves and resizes windows with keyboard shortcuts or by dragging them to a screen edge, like Snap in Windows.",
+  "kind": "software",
+  "section": "window-management",
+  "tags": [
+    "window-management",
+    "keyboard-shortcuts",
+    "macos"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macos"
+  ]
+}

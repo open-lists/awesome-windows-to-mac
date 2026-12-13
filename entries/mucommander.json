@@ -1,0 +1,19 @@
+{
+  "name": "muCommander",
+  "url": "https://www.mucommander.com/",
+  "repository": "https://github.com/mucommander/mucommander",
+  "description": "Dual-pane file manager that also browses archives and FTP, SFTP and SMB servers.",
+  "kind": "software",
+  "section": "file-managers",
+  "tags": [
+    "file-manager",
+    "dual-pane",
+    "cross-platform"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ]
+}

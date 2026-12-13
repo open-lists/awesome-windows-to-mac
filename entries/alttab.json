@@ -1,0 +1,17 @@
+{
+  "name": "AltTab",
+  "url": "https://alt-tab.app/",
+  "repository": "https://github.com/lwouis/alt-tab-macos",
+  "description": "Switches between individual windows with Alt+Tab and shows a thumbnail of each one, the way Windows does.",
+  "kind": "software",
+  "section": "window-management",
+  "tags": [
+    "window-switcher",
+    "window-management",
+    "macos"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "macos"
+  ]
+}

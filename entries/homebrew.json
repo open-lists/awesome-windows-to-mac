@@ -1,0 +1,19 @@
+{
+  "name": "Homebrew",
+  "url": "https://brew.sh/",
+  "repository": "https://github.com/Homebrew/brew",
+  "description": "Package manager that installs command-line tools and desktop apps on macOS and Linux with a single command.",
+  "kind": "software",
+  "section": "package-managers",
+  "tags": [
+    "package-manager",
+    "cli",
+    "macos"
+  ],
+  "license": "BSD-2-Clause",
+  "platforms": [
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

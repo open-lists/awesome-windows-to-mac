@@ -1,0 +1,16 @@
+{
+  "name": "Karabiner-Elements",
+  "url": "https://karabiner-elements.pqrs.org/",
+  "repository": "https://github.com/pqrs-org/Karabiner-Elements",
+  "description": "Remaps keys and modifier combinations across the whole system, for example to swap Command and Control on a PC keyboard.",
+  "kind": "software",
+  "section": "keyboard-mouse",
+  "tags": [
+    "keyboard",
+    "macos"
+  ],
+  "license": "Unlicense",
+  "platforms": [
+    "macos"
+  ]
+}

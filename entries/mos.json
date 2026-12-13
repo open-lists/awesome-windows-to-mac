@@ -1,0 +1,17 @@
+{
+  "name": "Mos",
+  "url": "https://mos.caldis.me/",
+  "repository": "https://github.com/Caldis/Mos",
+  "description": "Smooths mouse wheel scrolling and reverses its direction independently of the trackpad.",
+  "kind": "software",
+  "section": "keyboard-mouse",
+  "tags": [
+    "mouse",
+    "scrolling",
+    "macos"
+  ],
+  "license": "CC-BY-NC-4.0",
+  "platforms": [
+    "macos"
+  ]
+}

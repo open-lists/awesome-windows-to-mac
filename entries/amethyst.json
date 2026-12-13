@@ -1,0 +1,17 @@
+{
+  "name": "Amethyst",
+  "url": "https://ianyh.com/amethyst/",
+  "repository": "https://github.com/ianyh/Amethyst",
+  "description": "Tiling window manager that arranges open windows into layouts automatically and is controlled from the keyboard.",
+  "kind": "software",
+  "section": "window-management",
+  "tags": [
+    "window-management",
+    "keyboard-shortcuts",
+    "macos"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "macos"
+  ]
+}

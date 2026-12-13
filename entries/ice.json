@@ -1,0 +1,16 @@
+{
+  "name": "Ice",
+  "url": "https://icemenubar.app/",
+  "repository": "https://github.com/jordanbaird/Ice",
+  "description": "Menu bar manager that hides rarely used icons behind a toggle, similar to the overflow area of the Windows system tray.",
+  "kind": "software",
+  "section": "taskbar-start-menu",
+  "tags": [
+    "menu-bar",
+    "macos"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "macos"
+  ]
+}

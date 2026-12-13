@@ -1,0 +1,16 @@
+{
+  "name": "Loop",
+  "url": "https://github.com/mrkai77/Loop",
+  "repository": "https://github.com/mrkai77/Loop",
+  "description": "Window manager that snaps windows to halves, quarters and custom sizes through a radial menu or keyboard shortcuts.",
+  "kind": "software",
+  "section": "window-management",
+  "tags": [
+    "window-management",
+    "macos"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "macos"
+  ]
+}

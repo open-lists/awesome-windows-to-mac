@@ -1,0 +1,17 @@
+{
+  "name": "UTM",
+  "url": "https://getutm.app/",
+  "repository": "https://github.com/utmapp/UTM",
+  "description": "Runs Windows, Linux and macOS virtual machines on a Mac, using virtualization on Apple silicon and QEMU emulation for other architectures.",
+  "kind": "software",
+  "section": "windows-on-mac",
+  "tags": [
+    "virtualization",
+    "macos"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "macos",
+    "ios"
+  ]
+}
