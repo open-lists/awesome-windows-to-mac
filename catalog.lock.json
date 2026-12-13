@@ -1,1 +1,82 @@
-{}
+{
+  "alttab": {
+    "id": 91,
+    "url": "https://katalog.nks-hub.cz/en/entries/alttab"
+  },
+  "amethyst": {
+    "id": 92,
+    "url": "https://katalog.nks-hub.cz/en/entries/amethyst"
+  },
+  "coteditor": {
+    "id": 93,
+    "url": "https://katalog.nks-hub.cz/en/entries/coteditor"
+  },
+  "dockdoor": {
+    "id": 94,
+    "url": "https://katalog.nks-hub.cz/en/entries/dockdoor"
+  },
+  "double-commander": {
+    "id": 95,
+    "url": "https://katalog.nks-hub.cz/en/entries/double-commander"
+  },
+  "homebrew": {
+    "id": 96,
+    "url": "https://katalog.nks-hub.cz/en/entries/homebrew"
+  },
+  "ice": {
+    "id": 97,
+    "url": "https://katalog.nks-hub.cz/en/entries/ice"
+  },
+  "karabiner-elements": {
+    "id": 98,
+    "url": "https://katalog.nks-hub.cz/en/entries/karabiner-elements"
+  },
+  "linearmouse": {
+    "id": 99,
+    "url": "https://katalog.nks-hub.cz/en/entries/linearmouse"
+  },
+  "loop": {
+    "id": 100,
+    "url": "https://katalog.nks-hub.cz/en/entries/loop"
+  },
+  "maccy": {
+    "id": 101,
+    "url": "https://katalog.nks-hub.cz/en/entries/maccy"
+  },
+  "macpad": {
+    "id": 13,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/macpad"
+  },
+  "mos": {
+    "id": 102,
+    "url": "https://katalog.nks-hub.cz/en/entries/mos"
+  },
+  "mucommander": {
+    "id": 103,
+    "url": "https://katalog.nks-hub.cz/en/entries/mucommander"
+  },
+  "rectangle": {
+    "id": 104,
+    "url": "https://katalog.nks-hub.cz/en/entries/rectangle"
+  },
+  "stats": {
+    "id": 105,
+    "url": "https://katalog.nks-hub.cz/en/entries/stats"
+  },
+  "textida": {
+    "id": 9,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/textida"
+  },
+  "utm": {
+    "id": 106,
+    "url": "https://katalog.nks-hub.cz/en/entries/utm"
+  },
+  "windows-app": {
+    "id": 107,
+    "url": "https://katalog.nks-hub.cz/en/entries/windows-app"
+  },
+  "winmac": {
+    "id": 108,
+    "url": "https://katalog.nks-hub.cz/en/entries/winmac"
+  }
+}
