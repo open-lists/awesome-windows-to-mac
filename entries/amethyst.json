@@ -6,9 +6,8 @@
   "kind": "software",
   "section": "window-management",
   "tags": [
-    "window-management",
-    "keyboard-shortcuts",
-    "macos"
+    "window-tiling",
+    "keyboard-shortcuts"
   ],
   "license": "MIT",
   "platforms": [

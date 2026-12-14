@@ -7,8 +7,7 @@
   "section": "file-managers",
   "tags": [
     "file-manager",
-    "dual-pane",
-    "cross-platform"
+    "dual-pane"
   ],
   "license": "GPL-2.0",
   "platforms": [

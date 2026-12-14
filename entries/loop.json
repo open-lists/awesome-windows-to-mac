@@ -6,8 +6,8 @@
   "kind": "software",
   "section": "window-management",
   "tags": [
-    "window-management",
-    "macos"
+    "window-tiling",
+    "keyboard-shortcuts"
   ],
   "license": "GPL-3.0",
   "platforms": [

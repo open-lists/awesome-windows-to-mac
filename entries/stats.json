@@ -7,8 +7,8 @@
   "section": "system-monitor",
   "tags": [
     "system-monitor",
-    "menu-bar",
-    "macos"
+    "hardware",
+    "menu-bar"
   ],
   "license": "MIT",
   "platforms": [

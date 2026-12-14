@@ -6,9 +6,9 @@
   "kind": "software",
   "section": "taskbar-start-menu",
   "tags": [
-    "dock",
+    "taskbar",
     "window-switcher",
-    "macos"
+    "windows-to-mac"
   ],
   "license": "GPL-3.0",
   "platforms": [

@@ -7,7 +7,7 @@
   "section": "taskbar-start-menu",
   "tags": [
     "menu-bar",
-    "macos"
+    "windows-to-mac"
   ],
   "license": "GPL-3.0",
   "platforms": [

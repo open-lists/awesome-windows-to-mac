@@ -4,10 +4,13 @@
   "description": "Remote desktop client from Microsoft for connecting from a Mac to Windows PCs, Windows 365 and Azure Virtual Desktop.",
   "kind": "software",
   "section": "windows-on-mac",
+  "catalogCategory": "cat_networking",
   "tags": [
     "remote-desktop",
-    "macos"
+    "azure",
+    "windows-to-mac"
   ],
+  "license": "proprietary",
   "platforms": [
     "macos",
     "ios",

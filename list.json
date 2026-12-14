@@ -8,27 +8,32 @@
     {
       "id": "window-management",
       "title": "Window management",
-      "description": "Snapping, tiling and switching between windows."
+      "description": "Snapping, tiling and switching between windows.",
+      "catalogCategory": "cat_system_tools_windows"
     },
     {
       "id": "taskbar-start-menu",
       "title": "Taskbar and Start menu",
-      "description": "A taskbar, a Start menu, Dock previews and menu bar icons that behave like the Windows shell."
+      "description": "A taskbar, a Start menu, Dock previews and menu bar icons that behave like the Windows shell.",
+      "catalogCategory": "cat_system_tools_windows"
     },
     {
       "id": "keyboard-mouse",
       "title": "Keyboard and mouse",
-      "description": "Key remapping, scroll direction and pointer behaviour for PC keyboards and mice."
+      "description": "Key remapping, scroll direction and pointer behaviour for PC keyboards and mice.",
+      "catalogCategory": "cat_system_tools_input"
     },
     {
       "id": "clipboard",
       "title": "Clipboard",
-      "description": "Clipboard history like the one behind Win+V."
+      "description": "Clipboard history like the one behind Win+V.",
+      "catalogCategory": "cat_system_tools_input"
     },
     {
       "id": "file-managers",
       "title": "File managers",
-      "description": "Alternatives to Finder for people used to Explorer or Total Commander."
+      "description": "Alternatives to Finder for people used to Explorer or Total Commander.",
+      "catalogCategory": "cat_system_tools_files"
     },
     {
       "id": "system-monitor",
@@ -39,7 +44,7 @@
       "id": "text-editors",
       "title": "Notepad and text editors",
       "description": "Plain-text editors that stand in for Notepad and Notepad++.",
-      "catalogCategory": "cat_productivity"
+      "catalogCategory": "cat_productivity_notes"
     },
     {
       "id": "windows-on-mac",

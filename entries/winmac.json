@@ -6,11 +6,13 @@
   "section": "taskbar-start-menu",
   "tags": [
     "taskbar",
-    "start-menu",
+    "launcher",
     "window-switcher",
     "keyboard-shortcuts",
-    "macos"
+    "windows-to-mac",
+    "czech"
   ],
+  "license": "proprietary",
   "platforms": [
     "macos"
   ]

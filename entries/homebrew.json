@@ -7,8 +7,7 @@
   "section": "package-managers",
   "tags": [
     "package-manager",
-    "cli",
-    "macos"
+    "windows-to-mac"
   ],
   "license": "BSD-2-Clause",
   "platforms": [
