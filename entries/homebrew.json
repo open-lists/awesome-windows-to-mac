@@ -5,6 +5,9 @@
   "description": "Package manager that installs command-line tools and desktop apps on macOS and Linux with a single command.",
   "kind": "software",
   "section": "package-managers",
+  "alsoIn": [
+    "cat_development_delivery"
+  ],
   "tags": [
     "package-manager",
     "windows-to-mac"
