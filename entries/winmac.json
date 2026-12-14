@@ -15,5 +15,23 @@
   "license": "proprietary",
   "platforms": [
     "macos"
+  ],
+  "images": [
+    {
+      "file": "home.webp",
+      "alt": "Home page with the WinMac settings window over a desktop and a Windows-style taskbar"
+    },
+    {
+      "file": "taskbars.webp",
+      "alt": "Settings of the taskbars: content, position, icon size and the Windows-style layout"
+    },
+    {
+      "file": "start-menu.webp",
+      "alt": "Settings of the Start button and menu and the key that opens them"
+    },
+    {
+      "file": "dock-previews.webp",
+      "alt": "Settings of the window previews shown over the icons in the Dock"
+    }
   ]
 }
