@@ -19,19 +19,35 @@
   "images": [
     {
       "file": "home.webp",
-      "alt": "Home page with the WinMac settings window over a desktop and a Windows-style taskbar"
+      "alt": {
+        "en": "Home page with the WinMac settings window over a desktop and a Windows-style taskbar",
+        "cs": "Úvodní stránka s oknem nastavení WinMacu nad plochou a hlavním panelem ve stylu Windows",
+        "sk": "Úvodná stránka s oknom nastavení WinMacu nad plochou a panelom úloh v štýle Windows"
+      }
     },
     {
       "file": "taskbars.webp",
-      "alt": "Settings of the taskbars: content, position, icon size and the Windows-style layout"
+      "alt": {
+        "en": "Settings of the taskbars: content, position, icon size and the Windows-style layout",
+        "cs": "Nastavení hlavních panelů: obsah, umístění, velikost ikon a vzhled ve stylu Windows",
+        "sk": "Nastavenia panelov úloh: obsah, umiestnenie, veľkosť ikon a vzhľad v štýle Windows"
+      }
     },
     {
       "file": "start-menu.webp",
-      "alt": "Settings of the Start button and menu and the key that opens them"
+      "alt": {
+        "en": "Settings of the Start button and menu and the key that opens them",
+        "cs": "Nastavení tlačítka a nabídky Start a klávesy, která nabídku otevírá",
+        "sk": "Nastavenia tlačidla a ponuky Štart a klávesu, ktorý ponuku otvára"
+      }
     },
     {
       "file": "dock-previews.webp",
-      "alt": "Settings of the window previews shown over the icons in the Dock"
+      "alt": {
+        "en": "Settings of the window previews shown over the icons in the Dock",
+        "cs": "Nastavení náhledů oken, které se ukazují nad ikonami v Docku",
+        "sk": "Nastavenia náhľadov okien, ktoré sa ukazujú nad ikonami v Docku"
+      }
     }
   ]
 }
