@@ -1,4 +1,4 @@
-# Awesome Windows to Mac
+# Awesome Windows to Mac [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Tools that bring Windows habits to macOS for people who switched from a PC.
 
@@ -17,8 +17,6 @@ Belongs here: macOS apps that restore a behaviour people know from Windows, such
 - [Notepad and text editors](#notepad-and-text-editors)
 - [Windows on a Mac](#windows-on-a-mac)
 - [Package managers](#package-managers)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Window management
 
@@ -69,8 +67,8 @@ Process lists and live readings of CPU, memory, disk and network.
 Plain-text editors that stand in for Notepad and Notepad++.
 
 - [CotEditor](https://katalog.nks-hub.cz/en/entries/coteditor) - Plain-text editor for macOS with syntax highlighting, regular-expression find and replace and a split view. · [web](https://coteditor.com/) · [repo](https://github.com/coteditor/CotEditor) ![stars](https://img.shields.io/github/stars/coteditor/CotEditor?style=flat)
-- [MacPad](https://katalog.nks-hub.cz/cs/polozky/macpad) - Native tabbed text editor for macOS with draft recovery, pinned notes and controls modelled on Windows 11 Notepad. · [web](https://nks-hub.cz/reference/repo-nks-macpad) · [repo](https://github.com/nks-hub/nks-macpad) ![stars](https://img.shields.io/github/stars/nks-hub/nks-macpad?style=flat)
-- [Textida](https://katalog.nks-hub.cz/cs/polozky/textida) - Text editor for developers that opens large log files, source code and structured data, built with C# on .NET and Avalonia. · [web](https://textida.nks-hub.cz/) · [repo](https://github.com/nks-hub/textida) ![stars](https://img.shields.io/github/stars/nks-hub/textida?style=flat)
+- [MacPad](https://katalog.nks-hub.cz/en/entries/macpad) - Native tabbed text editor for macOS with draft recovery, pinned notes and controls modelled on Windows 11 Notepad. · [web](https://nks-hub.cz/reference/repo-nks-macpad) · [repo](https://github.com/nks-hub/nks-macpad) ![stars](https://img.shields.io/github/stars/nks-hub/nks-macpad?style=flat)
+- [Textida](https://katalog.nks-hub.cz/en/entries/textida) - Text editor for developers that opens large log files, source code and structured data, built with C# on .NET and Avalonia. · [web](https://textida.nks-hub.cz/) · [repo](https://github.com/nks-hub/textida) ![stars](https://img.shields.io/github/stars/nks-hub/textida?style=flat)
 
 ## Windows on a Mac
 
@@ -92,6 +90,4 @@ This README is generated after every merge, so changes made to it by hand are ov
 
 Every entry is also published in the [NKS Hub catalog](https://katalog.nks-hub.cz), and each project name above links to its catalog page.
 
-## License
-
-[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain. The icons in `icons/` belong to their projects; CC0 does not cover them.
+The list data is dedicated to the public domain under CC0 1.0. Icons and images belong to their projects; CC0 does not cover them.
