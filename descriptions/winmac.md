@@ -18,4 +18,4 @@ It runs on macOS 14 and later, on Intel and Apple silicon Macs. It asks for the 
 
 ## How to try it
 
-The trial has all features for 14 days, needs no e-mail address or licence key, and is a ZIP download from [winmac.nks-hub.cz](https://winmac.nks-hub.cz/). Full licences are issued by hand on request, and the website does not state a price. The version released in December 2026 is 0.1.22, and development continues.
+The trial has all features for 14 days and needs no e-mail address or licence key. Each Mac gets one, and starting it takes an internet connection. The current version is a ZIP download from [winmac.nks-hub.cz](https://winmac.nks-hub.cz/en/#access). Full licences are issued by hand on request, and the website does not state a price.
